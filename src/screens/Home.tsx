@@ -20,7 +20,7 @@ export default function Home({ navigation }: any) {
 
   async function confirmarConsulta(consultaId: number) {
     const consultasAtualizadas = consultas.map((c) =>
-      c.id === consultaId ? { ...c, status: "confirmada" as const } : c
+      c.id === consultaId ? { ...c, status: "confirmada" as const } : c,
     );
     setConsultas(consultasAtualizadas);
     await salvarConsultas(consultasAtualizadas);
@@ -28,7 +28,7 @@ export default function Home({ navigation }: any) {
 
   async function cancelarConsulta(consultaId: number) {
     const consultasAtualizadas = consultas.map((c) =>
-      c.id === consultaId ? { ...c, status: "cancelada" as const } : c
+      c.id === consultaId ? { ...c, status: "cancelada" as const } : c,
     );
     setConsultas(consultasAtualizadas);
     await salvarConsultas(consultasAtualizadas);
